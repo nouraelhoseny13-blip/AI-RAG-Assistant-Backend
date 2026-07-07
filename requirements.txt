@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+groq
+faiss-cpu
+numpy
+pypdf
+sentence-transformers
